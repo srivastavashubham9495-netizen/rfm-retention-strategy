@@ -1,0 +1,211 @@
+# Retention Strategy Report
+
+## Objective
+
+The objective of this analysis is to identify customer groups that require retention attention before deploying a machine learning churn prediction model.
+
+Customer segments were created using:
+
+### RFM Features
+- Recency
+- Frequency
+- Monetary Value
+
+### Additional Behavioral Signals
+- Complaint Rate
+- Reopen Rate
+- Web Engagement
+- Loyalty Tier
+- Marketing Intervention History
+
+---
+
+# Segment Definitions
+
+## 1. Champions
+
+### Characteristics
+- Recent purchasers
+- High purchase frequency
+- High spending levels
+- Strong engagement
+
+### Business Value
+These customers contribute significantly to revenue and show strong loyalty.
+
+### Recommended Action
+- VIP loyalty rewards
+- Early access to new products
+- Personalized recommendations
+- Referral incentives
+
+### Expected Outcome
+Higher customer lifetime value and advocacy.
+
+---
+
+## 2. Loyal Customers
+
+### Characteristics
+- Frequent repeat purchases
+- Strong loyalty tier status
+- Consistent engagement
+
+### Business Value
+Stable revenue contributors.
+
+### Recommended Action
+- Tier upgrade campaigns
+- Bundle offers
+- Cross-sell recommendations
+- Exclusive loyalty benefits
+
+### Expected Outcome
+Increased average order value and retention.
+
+---
+
+## 3. High Value but Unhappy
+
+### Characteristics
+- High spending customers
+- Elevated complaint rates
+- Frequent support interactions
+- Reopened support cases
+
+### Business Value
+High revenue contribution but elevated churn risk.
+
+### Recommended Action
+- Priority support handling
+- Customer success outreach
+- Recovery vouchers
+- Service issue investigation
+
+### Expected Outcome
+Prevention of high-value customer loss.
+
+---
+
+## 4. At Risk
+
+### Characteristics
+- Declining recency scores
+- Reduced engagement
+- Lower recent activity
+
+### Business Value
+Historically valuable customers who may churn soon.
+
+### Recommended Action
+- Win-back campaigns
+- Personalized offers
+- Product reminders
+- Re-engagement emails
+
+### Expected Outcome
+Recovery of customers before complete inactivity.
+
+---
+
+## 5. Dormant Customers
+
+### Characteristics
+- Long period since last purchase
+- Low engagement
+- Minimal recent website activity
+
+### Business Value
+Low probability of natural return.
+
+### Recommended Action
+- One-time reactivation campaign
+- Strong discount offer
+- Survey to understand disengagement
+
+### Expected Outcome
+Selective reactivation of dormant users.
+
+---
+
+## 6. New / Exploring
+
+### Characteristics
+- High browsing activity
+- Low purchase frequency
+- Recently acquired customers
+
+### Business Value
+Potential future revenue contributors.
+
+### Recommended Action
+- Product education
+- First-repeat-purchase incentives
+- Personalized onboarding journeys
+
+### Expected Outcome
+Improved conversion into repeat customers.
+
+---
+
+## 7. Regular Customers
+
+### Characteristics
+- Moderate purchasing activity
+- Moderate engagement
+- No strong risk indicators
+
+### Business Value
+Steady customer base.
+
+### Recommended Action
+- Standard marketing campaigns
+- Personalized recommendations
+- Seasonal promotions
+
+### Expected Outcome
+Retention and gradual value growth.
+
+---
+
+# Campaign Budget Prioritization
+
+Assume a fixed retention budget of $10,000.
+
+The budget should be allocated according to expected retention ROI.
+
+| Priority | Segment | Budget Allocation |
+|-----------|----------|------------------|
+| 1 | High Value but Unhappy | 35% |
+| 2 | At Risk | 25% |
+| 3 | Loyal Customers | 15% |
+| 4 | Champions | 10% |
+| 5 | New / Exploring | 10% |
+| 6 | Dormant Customers | 5% |
+
+---
+
+# Why High Value but Unhappy Customers Are Prioritized
+
+These customers:
+
+- Generate high revenue
+- Show dissatisfaction indicators
+- Have a meaningful probability of churn
+- Can often be retained through targeted intervention
+
+Losing a single high-value customer may have a larger financial impact than losing several low-value customers.
+
+Therefore, this segment offers the highest expected retention ROI.
+
+---
+
+# Business Recommendation
+
+Retention efforts should focus on:
+
+1. High Value but Unhappy
+2. At Risk
+3. Loyal Customers
+
+These segments offer the strongest balance between revenue protection and retention probability.

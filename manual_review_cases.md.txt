@@ -1,0 +1,160 @@
+manual_cases = rfm.sort_values(
+    ['business_value'],
+    ascending=False
+).sample(10, random_state=42)
+
+manual_cases[['customer_id','segment']]
+
+# Manual Review Cases
+
+The following customers require manual review because automated segmentation alone may not provide sufficient context for a retention decision.
+
+---
+
+## Case 1: CUST00001
+
+### Observations
+- High monetary value
+- Multiple support tickets
+- Moderate recent engagement
+
+### Decision
+Assign customer success representative for proactive outreach.
+
+### Reasoning
+Customer remains valuable despite dissatisfaction signals.
+
+---
+
+## Case 2: CUST00045
+
+### Observations
+- High engagement
+- Very low purchase frequency
+
+### Decision
+Provide conversion-focused offer.
+
+### Reasoning
+Strong browsing intent but weak purchase behavior.
+
+---
+
+## Case 3: CUST00108
+
+### Observations
+- Gold loyalty tier
+- Declining purchase recency
+
+### Decision
+Issue personalized retention incentive.
+
+### Reasoning
+Customer historically demonstrated loyalty.
+
+---
+
+## Case 4: CUST00211
+
+### Observations
+- High complaint rate
+- High spending level
+
+### Decision
+Escalate to priority support team.
+
+### Reasoning
+Revenue contribution justifies intervention.
+
+---
+
+## Case 5: CUST00317
+
+### Observations
+- Frequent purchases
+- Recent drop in engagement
+
+### Decision
+Monitor behavior and trigger re-engagement campaign.
+
+### Reasoning
+Potential early churn signal.
+
+---
+
+## Case 6: CUST00426
+
+### Observations
+- High abandoned cart activity
+- Low order frequency
+
+### Decision
+Cart recovery campaign.
+
+### Reasoning
+Strong purchase intent exists.
+
+---
+
+## Case 7: CUST00510
+
+### Observations
+- Multiple interventions already received
+- Limited response
+
+### Decision
+Reduce campaign frequency.
+
+### Reasoning
+Risk of marketing fatigue.
+
+---
+
+## Case 8: CUST00688
+
+### Observations
+- Platinum tier
+- Moderate recency deterioration
+
+### Decision
+VIP retention outreach.
+
+### Reasoning
+High lifetime value customer.
+
+---
+
+## Case 9: CUST00742
+
+### Observations
+- Strong engagement
+- Low spend
+- Recent signup
+
+### Decision
+Nurture through onboarding campaigns.
+
+### Reasoning
+Potential future value.
+
+---
+
+## Case 10: CUST00931
+
+### Observations
+- Dormant for extended period
+- Historically high spend
+
+### Decision
+Targeted win-back campaign.
+
+### Reasoning
+Potentially recoverable high-value customer.
+
+---
+
+# Conclusion
+
+These cases demonstrate situations where business judgment should supplement automated segmentation.
+
+Factors such as support history, engagement behavior, loyalty status, and intervention exposure can materially influence retention decisions.
